@@ -5,9 +5,9 @@
 		"@repo/config": "workspace:*",
 		"@repo/database": "workspace:*",
 		"@repo/logs": "workspace:*",
-		"chargebee-typescript": "^2.45.0",
-		"stripe": "^17.7.0",
-		"ufo": "^1.5.4"
+		"chargebee-typescript": "^2.53.0",
+		"stripe": "^19.1.0",
+		"ufo": "^1.6.1"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "1.9.4",
